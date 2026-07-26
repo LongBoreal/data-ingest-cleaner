@@ -1,6 +1,4 @@
 # Ingest Data Cleaner
-#### Video Demo:  [<URL HERE>](https://youtu.be/A805XYAotEI)
-#### Description:
 
 
 ## Overview
